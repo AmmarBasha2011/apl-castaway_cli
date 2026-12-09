@@ -1,20 +1,20 @@
 {
-  "name": "castaway_cli",
-  "package": "castaway-cli",
-  "version": "1.0.0",
-  "title": "مكتبة castaway_cli — مكتبة castAway للغة APL للغة APL",
-  "description": "مكتبة castAway للغة APL. كلمات عربية للغة APL تلف حزمة castAway.",
-  "entry": "castaway_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "castaway-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "castaway_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-castaway_cli"
+ "name": "castaway_cli",
+ "package": "castaway-cli",
+ "version": "1.0.0",
+ "title": "مكتبة castaway_cli للغة APL",
+ "description": "مكتبة castAway للغة APL. كلمات عربية للغة APL تلف حزمة castAway.",
+ "entry": "castaway_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "castaway-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "castaway_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-castaway_cli"
 }
